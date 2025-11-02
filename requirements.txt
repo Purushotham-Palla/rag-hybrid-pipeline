@@ -1,0 +1,7 @@
+streamlit
+google-genai
+sentence-transformers
+beautifulsoup4
+requests
+faiss-cpu
+numpy
